@@ -3,7 +3,7 @@
 
 #### Pictures:
 
-[img](/img/desktop_first.png)
+![Desktop](/img/desktop_first.png)
 
 [Insert picture]
 
